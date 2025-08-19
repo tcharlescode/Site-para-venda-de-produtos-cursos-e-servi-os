@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Ajustes específicos da página de produtos */
+    main {
+      margin-top: 120px;
+      padding: 40px;
+    }
+
+    .produtos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .produto-card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .produto-card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .produto-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .produto-card h2 {
+      margin: 10px 0;
+      font-size: 1.4em;
+    }
+
+    .produto-card p {
+      font-size: 0.95em;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .produto-card span {
+      display: block;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #420552;
+    }
+
+    .produto-card button {
+      background: #007bff;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .produto-card button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">💼 Programando</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html" class="ativo">Produtos</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- LISTA DE PRODUTOS -->
+  <main>
+    <h1>Produtos Disponíveis</h1>
+    <p>Confira abaixo os produtos que você pode adicionar à sua loja.</p>
+
+    <section class="produtos-grid">
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/300x180" alt="Produto 1">
+        <h2>Produto 1</h2>
+        <p>Descrição breve do produto 1.</p>
+        <span>R$ 99,90</span>
+        <button>Comprar</button>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/300x180" alt="Produto 2">
+        <h2>Produto 2</h2>
+        <p>Descrição breve do produto 2.</p>
+        <span>R$ 149,90</span>
+        <button>Comprar</button>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/300x180" alt="Produto 3">
+        <h2>Produto 3</h2>
+        <p>Descrição breve do produto 3.</p>
+        <span>R$ 199,90</span>
+        <button>Comprar</button>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/300x180" alt="Produto 4">
+        <h2>Produto 4</h2>
+        <p>Descrição breve do produto 4.</p>
+        <span>R$ 79,90</span>
+        <button>Comprar</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2025 - Meu Negócio. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
